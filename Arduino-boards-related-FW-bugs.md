@@ -1,4 +1,4 @@
-1. Arduino official Wiring bootloader is buggy
+1. Arduino official Wiring bootloader is buggy: it corrupts data when reading EEPROM
 * https://github.com/arduino/ArduinoCore-avr/issues/23
 
 Fix is already posted in the pull request 24 but it has not been integrated.
