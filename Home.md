@@ -1,4 +1,4 @@
-Some reference FAQ entry.
+Some avrdude FAQ entry.
 
 1) How to read the fuse settings with avrdude 7.0 and later?
 
