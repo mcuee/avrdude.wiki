@@ -11,5 +11,15 @@ If you want to do more, try "terminal mode" (-t). You can browse around interact
 2) JTAG could not write 1s to EEPROM.
 * https://github.com/avrdudes/avrdude/issues/1072
 
+Fixed in PR 1076.
+* https://github.com/avrdudes/avrdude/issues/1076
+
 3) Write flash rarely works in terminal mode for classic AVRs
 * https://github.com/avrdudes/avrdude/issues/1020
+
+Fixed in PR 1106 and PR 1121.
+* https://github.com/avrdudes/avrdude/pull/1106
+* https://github.com/avrdudes/avrdude/pull/1121
+
+4) optiboot timeout too fast, how to use it effectively in terminal mode?
+* https://github.com/avrdudes/avrdude/issues/1129
