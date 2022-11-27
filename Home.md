@@ -23,3 +23,6 @@ Fixed in PR 1106 and PR 1121.
 
 4) optiboot timeout too fast, how to use it effectively in terminal mode?
 * https://github.com/avrdudes/avrdude/issues/1129
+
+5) optiboot binary for official Arduino Nano Every and Nano 4808 Clone.
+https://github.com/avrdudes/avrdude/issues/1166#issuecomment-1302456228
