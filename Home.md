@@ -26,3 +26,17 @@ Fixed in PR 1106 and PR 1121.
 
 5) optiboot binary for official Arduino Nano Every and Nano 4808 Clone.
 https://github.com/avrdudes/avrdude/issues/1166#issuecomment-1302456228
+
+6) How to geneerate test hex file using srecord
+https://github.com/avrdudes/avrdude/issues/967#issuecomment-1129380825
+
+Not woring under Windows MSYS2 MinGW but should work under Linux
+```
+$ head -512c /dev/urandom | srec_cat - -binary -o - -intel > /tmp/rnd.eep
+```
+
+Working for all OS with bash shell.
+```
+$ yes The quick brown fox jumps over the lazy dog             | head -512c | srec_cat - -binary -o - -intel >/tmp/en.eep
+$ yes Z jagt im komplett verwahrlosten Taxi quer durch Bayern | head -512c | srec_cat - -binary -o - -intel >/tmp/de.eep
+```
