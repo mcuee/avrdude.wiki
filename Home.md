@@ -76,3 +76,6 @@ Some more:
 srec_cat urboot_atmega328p_autobaud_lednop_ur_vbl.hex -Intel --offset -0x0B00
 
 ```
+
+8) Not specific to avrdude but useful for Windows
+https://theitbros.com/how-to-delete-com-ports-in-use/
